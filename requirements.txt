@@ -1,0 +1,8 @@
+### **2. `requirements.txt`**
+
+torch>=2.0.0
+torch_geometric
+ogb
+numpy
+tqdm
+scikit-learn
